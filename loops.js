@@ -17,15 +17,17 @@ for(let i=1;i<=50;i++){
  }
 
 //question 2:Greatest common divisor(GCD)
-let num1=31;
-let num2=54;
-let gcd=0;
-for(let i=1;i<=num1 && i<=num2;i++){
-        if(num1%i===0  && num2%i===0){
-        gcd=i;
+let a = [31, 48, 100];
+let b = [54, 18, 25];
+for (let j = 0; j < 3; j++) {
+    let gcd = 1;
+    for (let i = 1; i <= a[j] && i <= b[j]; i++) {
+        if (a[j] % i === 0 && b[j] % i === 0) {
+            gcd = i;
+        }
     }
+    console.log("GCD of " + a[j] + " and " + b[j] + " is " + gcd);
 }
-console.log("The GCD of " + num1 + " and " + num2 + " is " + gcd);
 
 //quetion 3:sum of multiples
 let sum=0;
@@ -180,65 +182,85 @@ for(let i=1;i<=4;i++){
     console.log(pattern);
 }
 
-//task 9:
-for(let i=1;i<=8;i++){
-    let pattern="";
-    for(let j=1;j<=i;j++){
-        pattern+=j;
+//TASK 9: Ascending number pattern
+for (let i = 1; i <= 8; i++) {
+    let pattern = "";
+
+    for (let j = 1; j <= i; j++) {
+        pattern += j;
     }
     console.log(pattern);
 }
 
-//task 10:
-for(let i=1;i<=9;i++){
-    let pattern="";
-    for(let j=9;j>=10-i;j--){
-        pattern+=j;
+
+// TASK 10: Descending number pattern
+for (let i = 1; i <= 9; i++) {
+    let pattern = "";
+
+    for (let j = 9; j >= 10 - i; j--) {
+        pattern += j;
     }
     console.log(pattern);
 }
 
-//task 11:
-for(let i=5;i>=1;i--){
-    let pattern="";
-    for(let j=1;j<=i;j++){
-        pattern+=j;
+
+// TASK 11: Decreasing number triangle
+
+for (let i = 5; i >= 1; i--) {
+    let pattern = "";
+
+    for (let j = 1; j <= i; j++) {
+        pattern += j;
     }
     console.log(pattern);
 }
 
-//task 12:
-for(let i=1;i<=5;i++){
-    let pattern="";
-    for(let j=1;j<=5-i;j++){
-        pattern+="1";
+
+// TASK 12: 1 and 8 pattern
+for (let i = 1; i <= 5; i++) {
+    let pattern = "";
+
+    for (let j = 1; j <= 5 - i; j++) {
+        pattern += "1";
     }
-    for(let k=1;k<=i;k++){
-        pattern+="8";
+    for (let k = 1; k <= i; k++) {
+        pattern += "8";
     }
     console.log(pattern);
 }
 
-//task 13:
-let number="";
-for(let i=0;i<=8;i++){
-    let result="8".repeat(i+1);
-    console.log(number + (i===0?"0":"") + " * 9 + " + (8-i) + " = " + result);
-    number=number+(9-i);
+
+// TASK 13: Arithmetic expression pattern
+let number = 0;
+for (let i = 0; i <= 8; i++) {
+    let result = Number(String(number)) * 9 + (8 - i);
+    console.log(
+        number + " * 9 + " + (8 - i) + " = " + result
+    );
+    number = number * 10 + (9 - i);
 }
 
-//task 14:
+
+// TASK 14: Multiplication arithmetic pattern
 let number1 = "";
 for (let i = 1; i <= 9; i++) {
-    number1 = number1 + i;
+    number1 += i;
+
     let result = Number(number1) * 8 + i;
-    console.log(number1 + " x 8 + " + i + " = " + result);
+    console.log(
+        number1 + " * 8 + " + i + " = " + result
+    );
 }
 
-//task 15:
+
+// TASK 15: Three-column number pattern
 for (let i = 1; i <= 6; i++) {
-    console.log(i, 10 - i, 2 * (i - 1));
+    let first = i;
+    let second = 10 - i;
+    let third = 2 * (i - 1);
+    console.log(first + "   " + second + "   " + third);
 }
+
 
 //section 3:extra questions
 //1.sum of numbers
