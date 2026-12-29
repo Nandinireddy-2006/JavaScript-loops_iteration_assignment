@@ -262,32 +262,37 @@ for (let i = 1; i <= 6; i++) {
 }
 
 
-//section 3:extra questions
-//1.sum of numbers
+//Section 3: Extra questions
+//Extra 1.sum of numbers
 let sum1 = 0;
 for (let i = 1; i <= 100; i++) {
     sum1 = sum1 + i;
 }
-console.log(sum1);
+console.log("Sum of numbers from 1 to 100: "+sum1);
 
-//2.factorial
+//Extra 2.factorial
 let y = 5;
 let fact = 1;
 for (let i = 1; i <= y; i++) {
     fact = fact * i;
 }
-console.log(fact);
+console.log("Factorial of "+y+" is: "+fact);
 
-//3.count the digits
+//Extra 3.count the digits
 let n2 = 90817;
 let count = 0;
+if(n2===0){
+    count=1;
+} else{
+    n2=Math.abs(n2);
 while (n2 > 0) {
     count++;
     n2 = Math.floor(n2 / 10);
 }
-console.log(count);
+}
+console.log("Number of digits: "+count);
 
-//4.reverse of a number
+//Extra 4.reverse of a number
 let k= 1234;
 let reverse = 0;
 while (k > 0) {
@@ -295,19 +300,23 @@ while (k > 0) {
     reverse = reverse * 10 + digit;
     k = Math.floor(k / 10);
 }
-console.log(reverse);
+console.log("Reverse of number: "+reverse);
 
-//5.prime number
+//Extra 5.prime number
 let p = 29;
 let isPrime = true;
-for (let i = 2; i < num; i++) {
+if(p<=1){
+    isPrime=false;
+} else{
+for (let i = 2; i < Math.sqrt(p); i++) {
     if (p % i === 0) {
         isPrime = false;
         break;
     }
 }
+}
 if (isPrime) {
-    console.log("Prime");
+    console.log(p +" is a Prime number");
 } else {
-    console.log("Not Prime");
+    console.log(p +"is Not a Prime number");
 }
